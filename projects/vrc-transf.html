@@ -6,10 +6,16 @@
   <meta name="description" content="VRC Transf 是一款 Windows 版 VRChat 实时翻译工具，支持桌面字幕、麦克风译文和 Chatbox。">
   <title>VRC Transf · 个人博客</title>
   <link rel="canonical" href="https://zengxhzz.github.io/personal-blog/projects/vrc-transf.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VRC Transf · 个人博客">
+  <meta property="og:description" content="在 VRChat 里，听懂对方，也让对方读懂你。">
+  <meta property="og:url" content="https://zengxhzz.github.io/personal-blog/projects/vrc-transf.html">
+  <meta property="og:image" content="https://zengxhzz.github.io/personal-blog/assets/vrc-transf-cover.jpg">
+  <meta property="og:image:alt" content="蓝色屏幕光下，桌面上放着带麦克风的耳机">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/project-detail.css">
 </head>
-<body class="project-detail">
+<body class="project-detail case-vrc">
   <a class="skip-link" href="#main-content">跳到正文</a>
   <header class="top">
     <div class="top-row wrap">
@@ -17,19 +23,26 @@
       <nav aria-label="作品导航"><a href="../index.html#more-works"><span aria-hidden="true">←&nbsp;</span>返回作品</a></nav>
     </div>
   </header>
-  <main class="wrap" id="main-content" tabindex="-1">
-    <section class="case-masthead" aria-labelledby="project-title">
-      <div>
-        <h1 id="project-title">VRC Transf</h1>
-        <p class="case-intro">Windows 上的 VRChat 实时翻译工具</p>
+  <main id="main-content" tabindex="-1">
+    <section class="case-hero" aria-labelledby="project-title">
+      <div class="case-layout wrap">
+        <div class="case-lead">
+          <p class="case-medium">Windows 桌面应用</p>
+          <h1 id="project-title">VRC Transf</h1>
+          <p class="case-intro">在 VRChat 里，听懂对方，也让对方读懂你。</p>
+          <p class="case-tech">Python · OSC</p>
+          <div class="case-actions">
+            <a href="https://github.com/zengxhzz/vrc_transf/releases/latest">下载 Windows 安装包 <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/zengxhzz/vrc_transf">查看源码 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="case-cover">
+          <img src="../assets/vrc-transf-cover.jpg" width="1536" height="1024" alt="蓝色屏幕光下，桌面上放着带麦克风的耳机" fetchpriority="high">
+          <figcaption>VRChat 实时翻译 · 场景意象</figcaption>
+        </figure>
       </div>
-      <nav class="case-meta" aria-label="项目链接">
-        <p>Python · OSC</p>
-        <a href="https://github.com/zengxhzz/vrc_transf/releases/latest">下载 Windows 安装包 <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/zengxhzz/vrc_transf">查看源码 <span aria-hidden="true">↗</span></a>
-      </nav>
     </section>
-    <div class="case-notes">
+    <div class="wrap case-notes">
       <section aria-labelledby="caption-title">
         <h2 id="caption-title">桌面实时字幕</h2>
         <p>游戏音频的译文显示在桌面窗口。切到置顶的迷你字幕窗后，只显示最近两条游戏字幕，方便一边看游戏一边读译文。</p>
@@ -43,6 +56,11 @@
         <p>安装后，在设置的翻译选项里选择「演示（无需 Key）」，就能用示例文本体验字幕。实时翻译需要联网，并配置自己的翻译服务密钥。</p>
       </section>
     </div>
+    <nav class="case-related wrap" aria-label="其他作品">
+      <h2>其他作品</h2>
+      <a href="gentle-diary.html">Gentle Diary <span aria-hidden="true">↗</span></a>
+      <a href="youandme.html">两个人 <span aria-hidden="true">↗</span></a>
+    </nav>
   </main>
 </body>
 </html>

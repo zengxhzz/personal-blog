@@ -10,12 +10,12 @@
   <meta property="og:title" content="Gentle Diary · 个人博客">
   <meta property="og:description" content="Gentle Diary 是一款本地优先的日记应用。浏览它的写作界面和六款主题设计。">
   <meta property="og:url" content="https://zengxhzz.github.io/personal-blog/projects/gentle-diary.html">
-  <meta property="og:image" content="https://zengxhzz.github.io/personal-blog/docs/previews/gentle-diary-detail.png">
+  <meta property="og:image" content="https://zengxhzz.github.io/personal-blog/assets/gentle-diary-design.png">
   <meta property="og:image:alt" content="Gentle Diary 写作界面和主题设计预览">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/project-detail.css">
 </head>
-<body class="project-detail">
+<body class="project-detail case-diary">
   <a class="skip-link" href="#main-content">跳到正文</a>
   <header class="top">
     <div class="top-row wrap">
@@ -26,21 +26,27 @@
     </div>
   </header>
 
-  <main class="wrap" id="main-content" tabindex="-1">
-    <section class="case-masthead" aria-labelledby="project-title">
-      <div>
-        <h1 id="project-title">Gentle Diary</h1>
-        <p class="case-intro">本地优先的日记应用</p>
-      </div>
-      <div class="case-meta">
-        <p class="case-status">持续开发中</p>
-        <p>Vue 3 · Capacitor</p>
-        <a href="https://github.com/zengxhzz/gentle-diary" target="_blank" rel="noopener">查看源码 <span aria-hidden="true">↗</span></a>
-        <a href="../assets/gentle-diary-design.png">查看完整设计图</a>
+  <main id="main-content" tabindex="-1">
+    <section class="case-hero" aria-labelledby="project-title">
+      <div class="case-layout wrap">
+        <div class="case-lead">
+          <p class="case-medium">移动应用</p>
+          <h1 id="project-title">Gentle Diary</h1>
+          <p class="case-intro">把一天写下来，留在自己的设备里。</p>
+          <p class="case-tech">Vue 3 · Capacitor · 持续开发中</p>
+          <div class="case-actions">
+            <a href="../assets/gentle-diary-design.png">查看完整设计图 <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/zengxhzz/gentle-diary">查看源码 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="case-cover">
+          <img src="../assets/gentle-diary-design.png" width="1312" height="1199" alt="Gentle Diary 的编辑器、日历与主题设计总览" fetchpriority="high">
+          <figcaption>编辑器、主题与日历 · 界面设计稿</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="case-feature" aria-labelledby="writing-title">
+    <section class="wrap case-feature" aria-labelledby="writing-title">
       <div class="case-copy">
         <h2 id="writing-title">写作界面</h2>
         <p>同一个编辑器支持纯文字和图文混排。整理设计稿时，我把原本宽窄不一的 13 台手机外框统一为 154∶318，方便比较写作界面与各款主题。</p>
@@ -54,7 +60,7 @@
       </figure>
     </section>
 
-    <section class="case-feature case-feature-themes" aria-labelledby="themes-title">
+    <section class="wrap case-feature case-feature-themes" aria-labelledby="themes-title">
       <div class="case-copy">
         <h2 id="themes-title">主题设计</h2>
         <p>同一个写作界面，呈现六种视觉主题。</p>
@@ -67,6 +73,11 @@
         <figcaption>Gentle Diary 设计稿 · 主题</figcaption>
       </figure>
     </section>
+    <nav class="case-related wrap" aria-label="其他作品">
+      <h2>其他作品</h2>
+      <a href="vrc-transf.html">VRC Transf <span aria-hidden="true">↗</span></a>
+      <a href="youandme.html">两个人 <span aria-hidden="true">↗</span></a>
+    </nav>
   </main>
 </body>
 </html>

@@ -6,10 +6,16 @@
   <meta name="description" content="两个人是一款双人微信小程序，可以分享动态、安排心愿，并在地图和日历里回看回忆。">
   <title>两个人 · 个人博客</title>
   <link rel="canonical" href="https://zengxhzz.github.io/personal-blog/projects/youandme.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="两个人 · 个人博客">
+  <meta property="og:description" content="把随口说的「下次一起」，记成两个人的约定。">
+  <meta property="og:url" content="https://zengxhzz.github.io/personal-blog/projects/youandme.html">
+  <meta property="og:image" content="https://zengxhzz.github.io/personal-blog/assets/youandme-cover.jpg">
+  <meta property="og:image:alt" content="心愿清单里记着喝桂花拿铁、看日落和逛花市，右侧是发给对方的二选一">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/project-detail.css">
 </head>
-<body class="project-detail">
+<body class="project-detail case-pair">
   <a class="skip-link" href="#main-content">跳到正文</a>
   <header class="top">
     <div class="top-row wrap">
@@ -17,15 +23,25 @@
       <nav aria-label="作品导航"><a href="../index.html#more-works"><span aria-hidden="true">←&nbsp;</span>返回作品</a></nav>
     </div>
   </header>
-  <main class="wrap" id="main-content" tabindex="-1">
-    <section class="case-masthead" aria-labelledby="project-title">
-      <div>
-        <h1 id="project-title">两个人</h1>
-        <p class="case-intro">记录两个人日常的微信小程序</p>
+  <main id="main-content" tabindex="-1">
+    <section class="case-hero" aria-labelledby="project-title">
+      <div class="case-layout wrap">
+        <div class="case-lead">
+          <p class="case-medium">微信小程序</p>
+          <h1 id="project-title">两个人</h1>
+          <p class="case-intro">把随口说的「下次一起」，记成两个人的约定。</p>
+          <p class="case-tech">原生微信小程序 · uniCloud</p>
+          <div class="case-actions">
+            <a href="../assets/youandme-cover.jpg">放大看心愿设计 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="case-cover">
+          <img src="../assets/youandme-cover.jpg" width="1016" height="681" alt="心愿清单里记着喝桂花拿铁、看日落和逛花市，右侧是发给对方的二选一" fetchpriority="high">
+          <figcaption>心愿清单 / 二选一 · 小程序设计稿节选</figcaption>
+        </figure>
       </div>
-      <div class="case-meta"><p>原生微信小程序 · uniCloud</p></div>
     </section>
-    <div class="case-notes">
+    <div class="wrap case-notes">
       <section aria-labelledby="pair-title">
         <h2 id="pair-title">两人共享的日常</h2>
         <p>用邀请码配对后，两个人可以发布图文动态、留言，也可以记下对方喜欢的小事。</p>
@@ -39,6 +55,11 @@
         <p>完成的心愿会进入回忆。可以在地图上找去过的地方，也可以打开日历，从那一天找到同一条记录。</p>
       </section>
     </div>
+    <nav class="case-related wrap" aria-label="其他作品">
+      <h2>其他作品</h2>
+      <a href="gentle-diary.html">Gentle Diary <span aria-hidden="true">↗</span></a>
+      <a href="vrc-transf.html">VRC Transf <span aria-hidden="true">↗</span></a>
+    </nav>
   </main>
 </body>
 </html>
