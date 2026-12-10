@@ -10,7 +10,7 @@
 
 ## Cloudflare Workers Builds
 
-Worker 名称为 `personal-blog`，GitHub 生产分支为 `main`。Workers Builds 可使用以下命令。
+推送到 GitHub 的 `main` 分支后，Cloudflare Workers Builds 会自动构建并发布 `personal-blog`。构建和发布记录可在该 Worker 的 Deployments 页面查看。
 
 ```sh
 # Build command
