@@ -26,3 +26,4 @@ npx --yes wrangler@4.172.1 deploy
 
 - 首屏摄影由 Derek Lee 拍摄。 [Unsplash 照片](https://unsplash.com/photos/grayscale-photo-of-woman-walking-on-hallway-crLZQ0DF1_Y)
 - 项目图来自 Gentle Diary 的界面设计稿。 [Gentle Diary 仓库](https://github.com/zengxhzz/gentle-diary)
+- 「两个人」的封面取自项目的心愿清单和二选一设计稿。VRC Transf 的头显封面由 AI 生成。
