@@ -5,13 +5,18 @@ const root = await realpath(new URL('../', import.meta.url));
 const output = join(root, 'dist');
 const githubBase = 'https://zengxhzz.github.io/personal-blog/';
 const deployment = process.env.CF_PAGES_URL ? new URL(process.env.CF_PAGES_URL) : null;
+const configuredSite = process.env.PORTFOLIO_SITE_URL ? new URL(process.env.PORTFOLIO_SITE_URL) : null;
 
 if (deployment && (deployment.protocol !== 'https:' || !deployment.hostname.endsWith('.pages.dev'))) {
   throw new Error('CF_PAGES_URL must be an HTTPS Cloudflare Pages URL.');
 }
+if (configuredSite && (configuredSite.protocol !== 'https:' || configuredSite.href !== `${configuredSite.origin}/`)) {
+  throw new Error('PORTFOLIO_SITE_URL must be an HTTPS origin without a path.');
+}
 
 // Pages publishes builds at a unique URL. Metadata points to the stable project URL.
-const siteBase = deployment ? `https://${deployment.hostname.split('.').slice(-3).join('.')}/` : githubBase;
+const pagesBase = deployment ? `https://${deployment.hostname.split('.').slice(-3).join('.')}/` : githubBase;
+const siteBase = configuredSite?.href ?? pagesBase;
 const projects = await readdir(join(root, 'projects'), { withFileTypes: true });
 const pages = ['about.html', ...projects
   .filter((file) => file.isFile() && file.name.endsWith('.html'))
@@ -28,7 +33,7 @@ await rm(output, { recursive: true, force: true });
 
 for (const path of ['index.html', '404.html', 'sitemap.xml', ...pages]) {
   let content = await readFile(join(root, path), 'utf8');
-  if (deployment) {
+  if (siteBase !== githubBase) {
     for (const page of pages) {
       content = content.replaceAll(githubBase + page, siteBase + page.slice(0, -'.html'.length));
     }
@@ -43,4 +48,4 @@ for (const path of ['index.html', '404.html', 'sitemap.xml', ...pages]) {
 
 await cp(join(root, 'assets'), join(output, 'assets'), { recursive: true });
 await cp(join(root, 'docs/previews'), join(output, 'docs/previews'), { recursive: true });
-console.log('Cloudflare Pages files built in dist.');
+console.log('Cloudflare site files built in dist.');

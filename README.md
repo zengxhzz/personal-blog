@@ -8,9 +8,11 @@
 
 克隆仓库后，在浏览器中打开 `index.html`。
 
-## Cloudflare Pages 构建
+## Cloudflare 构建
 
-将 Pages 项目连接到本仓库，选择 `main` 作为生产分支。框架预设选择 `None`，构建命令填 `node scripts/build-pages.mjs`，输出目录填 `dist`。Cloudflare Pages 构建时会自动提供部署地址，生成的站点地图和页面元数据使用项目的 `pages.dev` 地址。
+在 PowerShell 中设置 `$env:PORTFOLIO_SITE_URL` 为生产站点的 HTTPS 地址，然后运行 `node scripts/build-pages.mjs`。将 `dist` 内的文件压缩成 ZIP，确保 `index.html` 位于压缩包根目录，再通过 Cloudflare Workers 的静态文件上传发布。
+
+Cloudflare Pages 也可用 `node scripts/build-pages.mjs` 构建，输出目录为 `dist`。Pages 会自动提供 `CF_PAGES_URL`，构建脚本用它生成站点地图和页面元数据。
 
 ## 图片来源
 
