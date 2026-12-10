@@ -2,7 +2,7 @@
 
 个人前端作品集。首页的滚动图集展示 Gentle Diary 的写作界面和主题，也可以进入 VRC Transf 和微信小程序「两个人」的详情页。
 
-[访问博客](https://zengxhzz.github.io/personal-blog/)
+[访问博客](https://personal-blog.zengxhzz.workers.dev/) · [GitHub Pages](https://zengxhzz.github.io/personal-blog/)
 
 ## 本地查看
 
