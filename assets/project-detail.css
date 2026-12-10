@@ -28,6 +28,11 @@
   letter-spacing: -.073em;
 }
 
+.case-notes { width: min(720px, 100%); padding-block: clamp(25px, 5vw, 70px); }
+.case-notes section + section { margin-top: 26px; padding-top: 24px; border-top: 1px solid var(--detail-rule); }
+.case-notes h2 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 34px); }
+.case-notes p { margin: 0; color: var(--detail-muted); font-size: 16px; line-height: 1.75; }
+
 .case-intro { margin: 18px 0 0; color: var(--detail-muted); font-size: 21px; line-height: 1.5; }
 .case-meta { display: grid; gap: 10px; justify-items: start; padding: 3px 2px 2px 0; font-size: 15px; }
 .case-meta p { margin: 0; color: var(--detail-muted); }

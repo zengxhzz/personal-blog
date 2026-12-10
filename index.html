@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>个人博客 · 前端作品与开发记录</title>
-  <meta name="description" content="前端作品与开发记录，精选项目 Gentle Diary。">
+  <meta name="description" content="前端作品与开发记录，包括 Gentle Diary、VRC Transf 和微信小程序「两个人」。">
   <link rel="canonical" href="https://zengxhzz.github.io/personal-blog/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="个人博客 · 前端作品与开发记录">
-  <meta property="og:description" content="前端作品与开发记录，精选项目 Gentle Diary。">
+  <meta property="og:description" content="前端作品与开发记录，包括 Gentle Diary、VRC Transf 和微信小程序「两个人」。">
   <meta property="og:url" content="https://zengxhzz.github.io/personal-blog/">
   <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -45,7 +45,7 @@
 
     <section class="work" id="work" aria-labelledby="work-title">
       <div class="work-scene wrap">
-        <div class="section-line"><h2 id="work-title">精选作品</h2><span>持续开发中</span></div>
+        <div class="section-line"><h2 id="work-title">精选作品</h2><a class="works-jump" href="#more-works">更多作品 <span aria-hidden="true">↓</span></a></div>
         <article class="project">
           <div class="project-copy">
             <h3>Gentle<br> Diary</h3>
@@ -79,6 +79,25 @@
             </div>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section class="more-works" id="more-works" aria-labelledby="more-works-title">
+      <div class="wrap">
+        <h2 id="more-works-title">更多作品</h2>
+        <div class="works-grid">
+          <article class="work-card">
+            <p class="work-platform">Windows 桌面应用</p>
+            <h3><a href="projects/vrc-transf.html">VRC Transf <span aria-hidden="true">↗</span></a></h3>
+            <p>给 VRChat 用的实时翻译工具。游戏译文显示在桌面字幕窗，麦克风译文可以发到游戏内聊天框。</p>
+            <a class="work-download" href="https://github.com/zengxhzz/vrc_transf/releases/latest">下载 Windows 版 <span aria-hidden="true">↓</span></a>
+          </article>
+          <article class="work-card">
+            <p class="work-platform">微信小程序</p>
+            <h3><a href="projects/youandme.html">两个人 <span aria-hidden="true">↗</span></a></h3>
+            <p>两人配对后，可以一起记动态、约定想做的事，再从日历和地图回看共同的回忆。</p>
+          </article>
+        </div>
       </div>
     </section>
 

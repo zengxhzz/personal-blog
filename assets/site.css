@@ -66,7 +66,7 @@ main section[id] { scroll-margin-top: var(--nav-height); }
 .work-scene { position: sticky; top: var(--nav-height); padding-block: clamp(25px, 4.8vh, 60px); }
 .section-line { display: flex; justify-content: space-between; gap: 14px; align-items: baseline; border-bottom: 1px solid #26292440; padding-bottom: 15px; }
 .section-line h2 { margin: 0; font-size: clamp(20px, 2vw, 29px); }
-.section-line span { color: #53554f; font-size: 12px; }
+.works-jump { color: #53554f; font-size: 13px; text-underline-offset: 4px; }
 .project { display: grid; grid-template-columns: minmax(0, .61fr) minmax(0, 1.39fr); gap: clamp(19px, 4.1vw, 67px); align-items: center; padding-top: clamp(22px, 3.2vw, 49px); }
 .project-copy { min-width: 0; transform: translate3d(0, var(--project-copy-y, 0px), 0); }
 .project-copy h3 { margin: 0; font-size: clamp(35px, 5vw, 78px); line-height: .99; letter-spacing: -.053em; overflow-wrap: anywhere; }
@@ -117,6 +117,17 @@ main section[id] { scroll-margin-top: var(--nav-height); }
   .plate figcaption span { display: block; margin-top: 4px; }
 }
 
+.more-works { padding-block: clamp(32px, 6vw, 95px); background: var(--chalk); color: #191a18; }
+.more-works h2 { margin: 0 0 18px; font-size: clamp(20px, 2vw, 29px); }
+.works-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 2vw, 28px); }
+.work-card { padding: clamp(22px, 3.4vw, 45px); border: 1px solid #26292432; }
+.work-card .work-platform { margin: 0 0 12px; font-size: 13px; }
+.work-card h3 { margin: 0; font-size: clamp(30px, 4.2vw, 60px); letter-spacing: -.04em; }
+.work-card h3 a { display: inline-flex; align-items: baseline; gap: 10px; text-decoration: none; }
+.work-card h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .13em; }
+.work-card h3 a span { font-size: .5em; }
+.work-card p { max-width: 32em; margin: 10px 0 0; color: #535650; line-height: 1.65; }
+.work-download { display: inline-block; margin-top: 18px; font-size: 14px; text-underline-offset: 4px; }
 .about { padding-block: clamp(46px, 7vw, 101px); }
 .about h2 { margin: 0 0 10px; font-size: clamp(22px, 3vw, 36px); }
 .about p { max-width: 32em; margin: 0 0 12px; color: #c7c5bf; line-height: 1.65; }
@@ -138,6 +149,7 @@ main section[id] { scroll-margin-top: var(--nav-height); }
   .project-copy { transform: none; }
   .project-copy h3 br { display: none; }
   .project-copy p { margin: 11px 0 13px; }
+  .works-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
