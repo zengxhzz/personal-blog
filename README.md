@@ -8,11 +8,19 @@
 
 克隆仓库后，在浏览器中打开 `index.html`。
 
-## Cloudflare 构建
+## Cloudflare Workers Builds
 
-在 PowerShell 中设置 `$env:PORTFOLIO_SITE_URL` 为生产站点的 HTTPS 地址，然后运行 `node scripts/build-pages.mjs`。将 `dist` 内的文件压缩成 ZIP，确保 `index.html` 位于压缩包根目录，再通过 Cloudflare Workers 的静态文件上传发布。
+Worker 名称为 `personal-blog`，GitHub 生产分支为 `main`。Workers Builds 可使用以下命令。
 
-Cloudflare Pages 也可用 `node scripts/build-pages.mjs` 构建，输出目录为 `dist`。Pages 会自动提供 `CF_PAGES_URL`，构建脚本用它生成站点地图和页面元数据。
+```sh
+# Build command
+PORTFOLIO_SITE_URL=https://personal-blog.zengxhzz.workers.dev node scripts/build-pages.mjs
+
+# Deploy command
+npx --yes wrangler@4.172.1 deploy
+```
+
+本地可设置同一个 `PORTFOLIO_SITE_URL` 并运行构建命令，静态文件输出到 `dist`。`wrangler.jsonc` 定义静态文件目录与页面路由。
 
 ## 图片来源
 
